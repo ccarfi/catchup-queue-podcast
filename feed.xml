@@ -16,27 +16,7 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
     </image>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Personal Journals" />
-    <lastBuildDate>Tue, 08 Dec 2026 12:30:08 GMT</lastBuildDate>
-    <item>
-      <title>J Wortham 🌿 - What’s In My Go Bag - Part 1 of 2 - 2026-12-01-161812</title>
-      <description>Added from catchupQueue on 2026-12-01 (Part 1 of 2)</description>
-      <pubDate>Tue, 01 Dec 2026 16:18:20 -0800</pubDate>
-      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1Rxf0xwu_6TKoa61NTm0vMQLQPOaEuKwk" length="3889920" type="audio/mpeg" />
-      <guid isPermaLink="false">https://drive.google.com/uc?export=download&amp;id=1Rxf0xwu_6TKoa61NTm0vMQLQPOaEuKwk</guid>
-      <itunes:author>Genghis</itunes:author>
-      <itunes:image href="https://raw.githubusercontent.com/ccarfi/catchup-queue-podcast/main/cover.jpg" />
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>J Wortham 🌿 - What’s In My Go Bag - Part 2 of 2 - 2026-12-01-161816</title>
-      <description>Added from catchupQueue on 2026-12-01 (Part 2 of 2)</description>
-      <pubDate>Tue, 01 Dec 2026 16:18:20 -0800</pubDate>
-      <enclosure url="https://drive.google.com/uc?export=download&amp;id=1t4SxpGc323_mGakZoCX6NOIVuGW33dW2" length="2767104" type="audio/mpeg" />
-      <guid isPermaLink="false">https://drive.google.com/uc?export=download&amp;id=1t4SxpGc323_mGakZoCX6NOIVuGW33dW2</guid>
-      <itunes:author>Genghis</itunes:author>
-      <itunes:image href="https://raw.githubusercontent.com/ccarfi/catchup-queue-podcast/main/cover.jpg" />
-      <itunes:explicit>false</itunes:explicit>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 12:30:07 GMT</lastBuildDate>
     <item>
       <title>Margaret Killjoy from Birds Before the Storm - Ten Years Trans - Part 1 of 2 - 2026-12-03-081824</title>
       <description>Added from catchupQueue on 2026-12-03 (Part 1 of 2)</description>
